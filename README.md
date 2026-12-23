@@ -1,5 +1,5 @@
 # House-Price-Prediction
-abou the sales price
+about the sales price
 
 # House Price Prediction
 
